@@ -13,9 +13,9 @@ public class RadioTest {
     @Test
     public void shouldChangeNextStation (){
         Radio radio = new Radio ();
-        radio.setCurrentRadioStation (0);
+        radio.setCurrentRadioStation (5);
         radio.next();
-        Assertions.assertEquals(1, radio.getCurrentRadioStation());
+        Assertions.assertEquals(6, radio.getCurrentRadioStation());
     }
     @Test
     public void shouldChangePrevStation (){
