@@ -1,14 +1,10 @@
+import lombok.*;
+
+@Getter
 public class Radio {
     private int currentRadioStation;
     private int currentVolume;
 
-    public int getCurrentRadioStation() {
-        return currentRadioStation;
-    }
-
-    public int getCurrentVolume() {
-        return currentVolume;
-    }
 
     public void setCurrentRadioStation(int currentRadioStation) {
         if (currentRadioStation < 0) {
